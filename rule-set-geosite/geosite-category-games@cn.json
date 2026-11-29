@@ -4,7 +4,8 @@
             "domain": [
                 "xboxlive.cn",
                 "bluearchive-cn.com",
-                "gog.qtlglb.com",
+                "leagueoflegends.cn",
+                "lpl.com.cn",
                 "csgo.com.cn",
                 "csgo.wmsj.cn",
                 "dota2.com.cn",
@@ -23,6 +24,7 @@
                 "steamchina.com",
                 "gstore.val.manlaxy.com",
                 "yostar.cn",
+                "gog.qtlglb.com",
                 "legendofzelda.cn",
                 "legendofzelda.com.cn",
                 "miitomo.com.cn",
@@ -34,13 +36,13 @@
                 "xn--mts47c3w9b1qr.cn",
                 "mariokart.cn",
                 "mariokart.com.cn",
-                "supermariobros.com.cn",
-                "leagueoflegends.cn",
-                "lpl.com.cn"
+                "supermariobros.com.cn"
             ],
             "domain_suffix": [
                 ".xboxlive.cn",
                 ".bluearchive-cn.com",
+                ".leagueoflegends.cn",
+                ".lpl.com.cn",
                 ".csgo.com.cn",
                 ".csgo.wmsj.cn",
                 ".dota2.com.cn",
@@ -67,9 +69,7 @@
                 ".xn--mts47c3w9b1qr.cn",
                 ".mariokart.cn",
                 ".mariokart.com.cn",
-                ".supermariobros.com.cn",
-                ".leagueoflegends.cn",
-                ".lpl.com.cn"
+                ".supermariobros.com.cn"
             ],
             "domain_regex": [
                 "^.+-mihayo\\.akamaized\\.net$",
