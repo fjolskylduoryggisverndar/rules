@@ -2,9 +2,12 @@
     "rules": [
         {
             "domain": [
-                "cdn.ampproject.org",
+                "crashlyticsreports-pa.googleapis.com",
+                "firebase-settings.crashlytics.com",
+                "update.crashlytics.com",
                 "jetbrains.com.cn",
                 "cdn.jetbrains.com",
+                "cdn.ampproject.org",
                 "microsoftreactor.cn",
                 "microsoftreactor.com.cn",
                 "reactorms.com.cn",
@@ -23,10 +26,7 @@
                 "researchkit.cn",
                 "researchkit.com.cn",
                 "swiftui.cn",
-                "swiftui.com.cn",
-                "crashlyticsreports-pa.googleapis.com",
-                "firebase-settings.crashlytics.com",
-                "update.crashlytics.com"
+                "swiftui.com.cn"
             ],
             "domain_suffix": [
                 ".jetbrains.com.cn",
