@@ -2,22 +2,22 @@
     "rules": [
         {
             "domain": [
+                "ads.youtube.com",
+                "disney.my.sentry.io",
                 "ads-pixiv.net",
+                "insights-collector.gog.com",
+                "log-upload-os.hoyoverse.com",
                 "adeventtracker.spotify.com",
                 "adstudio-assets.scdn.co",
                 "bloodhound.spotify.com",
-                "analytics.tiktok.com",
-                "insights-collector.gog.com",
-                "log-upload-os.hoyoverse.com",
-                "ads.youtube.com",
-                "disney.my.sentry.io"
+                "analytics.tiktok.com"
             ],
             "domain_suffix": [
+                ".ads.youtube.com",
                 ".ads-pixiv.net",
-                ".analytics.tiktok.com",
                 ".insights-collector.gog.com",
                 ".log-upload-os.hoyoverse.com",
-                ".ads.youtube.com"
+                ".analytics.tiktok.com"
             ]
         }
     ]
