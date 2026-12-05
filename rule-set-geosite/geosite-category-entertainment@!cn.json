@@ -41,6 +41,7 @@
                 "roovza.inapps.appsflyersdk.com",
                 "roovza.launches.appsflyersdk.com",
                 "roovza.skadsdk.appsflyersdk.com",
+                "analytics.tiktok.com",
                 "webnovel.com"
             ],
             "domain_suffix": [
@@ -77,6 +78,7 @@
                 ".tiktokcdn.com.edgesuite.net",
                 ".tiktokv.com.edgekey.net",
                 ".tiktokv.com.edgesuite.net",
+                ".analytics.tiktok.com",
                 ".webnovel.com"
             ]
         }

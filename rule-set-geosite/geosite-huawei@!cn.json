@@ -3,6 +3,7 @@
         {
             "domain": [
                 "dbankcloud.ru",
+                "dt.dbankcloud.ru",
                 "huaweicloud-dns.net",
                 "huaweicloud-dns.org",
                 "ae-ad-1.myhuaweicloud.com",
@@ -50,6 +51,7 @@
             ],
             "domain_suffix": [
                 ".dbankcloud.ru",
+                ".dt.dbankcloud.ru",
                 ".huaweicloud-dns.net",
                 ".huaweicloud-dns.org",
                 ".ae-ad-1.myhuaweicloud.com",
