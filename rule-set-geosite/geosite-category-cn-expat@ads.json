@@ -2,13 +2,13 @@
     "rules": [
         {
             "domain": [
-                "dt.dbankcloud.ru",
                 "analytics.tiktok.com",
+                "dt.dbankcloud.ru",
                 "htrace.wetvinfo.com"
             ],
             "domain_suffix": [
-                ".dt.dbankcloud.ru",
                 ".analytics.tiktok.com",
+                ".dt.dbankcloud.ru",
                 ".htrace.wetvinfo.com"
             ]
         }
