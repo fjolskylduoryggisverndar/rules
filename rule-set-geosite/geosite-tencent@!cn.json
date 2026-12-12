@@ -8,9 +8,6 @@
                 "wetvinfo.com",
                 "wetv.qq.com",
                 "htrace.wetvinfo.com",
-                "tencentgames.com",
-                "levelinfinite.com",
-                "nikke-en.com",
                 "webnovel.com",
                 "intltencentcos.com",
                 "ap-hongkong.myqcloud.com",
@@ -74,7 +71,10 @@
                 "ca.file.myqcloud.com",
                 "ger.file.myqcloud.com",
                 "rumt-sg.com",
-                "rumt-us.com"
+                "rumt-us.com",
+                "tencentgames.com",
+                "levelinfinite.com",
+                "nikke-en.com"
             ],
             "domain_suffix": [
                 ".tencent.co.id",
@@ -82,9 +82,6 @@
                 ".wetv.vip",
                 ".wetvinfo.com",
                 ".htrace.wetvinfo.com",
-                ".tencentgames.com",
-                ".levelinfinite.com",
-                ".nikke-en.com",
                 ".webnovel.com",
                 ".intltencentcos.com",
                 ".ap-hongkong.myqcloud.com",
@@ -148,7 +145,10 @@
                 ".ca.file.myqcloud.com",
                 ".ger.file.myqcloud.com",
                 ".rumt-sg.com",
-                ".rumt-us.com"
+                ".rumt-us.com",
+                ".tencentgames.com",
+                ".levelinfinite.com",
+                ".nikke-en.com"
             ]
         }
     ]

@@ -50,10 +50,6 @@
                 "utoken.umeng.com",
                 "w.cnzz.com",
                 "z.gds.cnzz.com",
-                "v6-adashx.ut.cainiao.com",
-                "adashx.ut.ele.me",
-                "h-adashx.ut.ele.me",
-                "v6-adashx.ut.ele.me",
                 "ad.api.3g.youku.com",
                 "ad.api.mobile.youku.com",
                 "ad.mobile.youku.com",
@@ -88,7 +84,11 @@
                 "dualstack-logs.amap.com",
                 "logs.amap.com",
                 "optimus-ads.amap.com",
-                "v6-adashx.ut.amap.com"
+                "v6-adashx.ut.amap.com",
+                "adashx.ut.ele.me",
+                "h-adashx.ut.ele.me",
+                "v6-adashx.ut.ele.me",
+                "v6-adashx.ut.cainiao.com"
             ],
             "domain_suffix": [
                 ".a.alimama.cn",
@@ -139,10 +139,6 @@
                 ".utoken.umeng.com",
                 ".w.cnzz.com",
                 ".z.gds.cnzz.com",
-                ".v6-adashx.ut.cainiao.com",
-                ".adashx.ut.ele.me",
-                ".h-adashx.ut.ele.me",
-                ".v6-adashx.ut.ele.me",
                 ".ad.api.3g.youku.com",
                 ".ad.api.mobile.youku.com",
                 ".ad.mobile.youku.com",
@@ -177,7 +173,11 @@
                 ".dualstack-logs.amap.com",
                 ".logs.amap.com",
                 ".optimus-ads.amap.com",
-                ".v6-adashx.ut.amap.com"
+                ".v6-adashx.ut.amap.com",
+                ".adashx.ut.ele.me",
+                ".h-adashx.ut.ele.me",
+                ".v6-adashx.ut.ele.me",
+                ".v6-adashx.ut.cainiao.com"
             ]
         }
     ]
