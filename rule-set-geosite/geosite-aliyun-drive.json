@@ -2,7 +2,6 @@
     "rules": [
         {
             "domain": [
-                "alicloudccp.com",
                 "alipan.com",
                 "aliyundrive.cloud",
                 "aliyundrive.com",
@@ -10,7 +9,6 @@
                 "yunpan.aliyun.com"
             ],
             "domain_suffix": [
-                ".alicloudccp.com",
                 ".alipan.com",
                 ".aliyundrive.cloud",
                 ".aliyundrive.com",

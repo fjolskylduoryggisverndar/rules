@@ -2,6 +2,8 @@
     "rules": [
         {
             "domain": [
+                "yostar.cn",
+                "bluearchive-cn.com",
                 "legendofzelda.cn",
                 "legendofzelda.com.cn",
                 "miitomo.com.cn",
@@ -14,12 +16,6 @@
                 "mariokart.cn",
                 "mariokart.com.cn",
                 "supermariobros.com.cn",
-                "leagueoflegends.cn",
-                "lpl.com.cn",
-                "bluearchive-cn.com",
-                "xboxlive.cn",
-                "yostar.cn",
-                "gog.qtlglb.com",
                 "csgo.com.cn",
                 "csgo.wmsj.cn",
                 "dota2.com.cn",
@@ -36,9 +32,15 @@
                 "lv.queniujq.cn",
                 "xz.pphimalayanrt.com",
                 "steamchina.com",
-                "gstore.val.manlaxy.com"
+                "gstore.val.manlaxy.com",
+                "leagueoflegends.cn",
+                "lpl.com.cn",
+                "xboxlive.cn",
+                "gog.qtlglb.com"
             ],
             "domain_suffix": [
+                ".yostar.cn",
+                ".bluearchive-cn.com",
                 ".legendofzelda.cn",
                 ".legendofzelda.com.cn",
                 ".miitomo.com.cn",
@@ -51,11 +53,6 @@
                 ".mariokart.cn",
                 ".mariokart.com.cn",
                 ".supermariobros.com.cn",
-                ".leagueoflegends.cn",
-                ".lpl.com.cn",
-                ".bluearchive-cn.com",
-                ".xboxlive.cn",
-                ".yostar.cn",
                 ".csgo.com.cn",
                 ".csgo.wmsj.cn",
                 ".dota2.com.cn",
@@ -69,7 +66,10 @@
                 ".steampowered.com.8686c.com",
                 ".steamstatic.com.8686c.com",
                 ".steamchina.com",
-                ".gstore.val.manlaxy.com"
+                ".gstore.val.manlaxy.com",
+                ".leagueoflegends.cn",
+                ".lpl.com.cn",
+                ".xboxlive.cn"
             ],
             "domain_regex": [
                 "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$",
