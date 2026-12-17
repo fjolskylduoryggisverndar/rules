@@ -2,7 +2,6 @@
     "rules": [
         {
             "domain": [
-                "webnovel.com",
                 "bytedapm.com",
                 "muscdn.com",
                 "musical.ly",
@@ -42,10 +41,10 @@
                 "roovza.inapps.appsflyersdk.com",
                 "roovza.launches.appsflyersdk.com",
                 "roovza.skadsdk.appsflyersdk.com",
-                "analytics.tiktok.com"
+                "analytics.tiktok.com",
+                "webnovel.com"
             ],
             "domain_suffix": [
-                ".webnovel.com",
                 ".bytedapm.com",
                 ".muscdn.com",
                 ".musical.ly",
@@ -79,7 +78,8 @@
                 ".tiktokcdn.com.edgesuite.net",
                 ".tiktokv.com.edgekey.net",
                 ".tiktokv.com.edgesuite.net",
-                ".analytics.tiktok.com"
+                ".analytics.tiktok.com",
+                ".webnovel.com"
             ]
         }
     ]

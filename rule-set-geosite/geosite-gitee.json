@@ -4,12 +4,14 @@
             "domain": [
                 "gitee.com",
                 "gitee.io",
-                "giteeusercontent.com"
+                "giteeusercontent.com",
+                "moark.com"
             ],
             "domain_suffix": [
                 ".gitee.com",
                 ".gitee.io",
-                ".giteeusercontent.com"
+                ".giteeusercontent.com",
+                ".moark.com"
             ]
         }
     ]
