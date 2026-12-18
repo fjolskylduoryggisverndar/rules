@@ -2,14 +2,14 @@
     "rules": [
         {
             "domain": [
+                "dmm.co.jp",
                 "dmmrex.com",
-                "fanza.jp",
-                "dmm.co.jp"
+                "fanza.jp"
             ],
             "domain_suffix": [
+                ".dmm.co.jp",
                 ".dmmrex.com",
-                ".fanza.jp",
-                ".dmm.co.jp"
+                ".fanza.jp"
             ]
         }
     ]

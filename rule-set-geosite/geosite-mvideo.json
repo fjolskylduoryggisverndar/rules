@@ -2,9 +2,9 @@
     "rules": [
         {
             "domain": [
-                "mvideo.edna.io",
                 "acmvid.com",
-                "mvideo.ru"
+                "mvideo.ru",
+                "mvideo.edna.io"
             ],
             "domain_suffix": [
                 ".acmvid.com",

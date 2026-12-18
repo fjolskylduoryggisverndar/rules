@@ -2,8 +2,8 @@
     "rules": [
         {
             "domain": [
-                "dazn.com",
                 "dazn-api.com",
+                "dazn.com",
                 "dazndn.com",
                 "daznfeeds.com",
                 "daznplayer.com",
@@ -12,8 +12,8 @@
                 "indaznlab.com"
             ],
             "domain_suffix": [
-                ".dazn.com",
                 ".dazn-api.com",
+                ".dazn.com",
                 ".dazndn.com",
                 ".daznfeeds.com",
                 ".daznplayer.com",

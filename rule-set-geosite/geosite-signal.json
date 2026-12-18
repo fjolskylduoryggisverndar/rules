@@ -6,8 +6,8 @@
                 "signal.group",
                 "signal.link",
                 "signal.me",
-                "signal.tube",
                 "signal.org",
+                "signal.tube",
                 "signalusers.org",
                 "whispersystems.org"
             ],
@@ -16,8 +16,8 @@
                 ".signal.group",
                 ".signal.link",
                 ".signal.me",
-                ".signal.tube",
                 ".signal.org",
+                ".signal.tube",
                 ".signalusers.org",
                 ".whispersystems.org"
             ]

@@ -2,12 +2,12 @@
     "rules": [
         {
             "domain": [
-                "wyndlabs.ai",
-                "wynd.network"
+                "wynd.network",
+                "wyndlabs.ai"
             ],
             "domain_suffix": [
-                ".wyndlabs.ai",
-                ".wynd.network"
+                ".wynd.network",
+                ".wyndlabs.ai"
             ]
         }
     ]

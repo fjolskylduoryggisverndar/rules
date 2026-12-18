@@ -2,8 +2,8 @@
     "rules": [
         {
             "domain": [
-                "geetest.datasink.sensorsdata.cn",
-                "geetest.com"
+                "geetest.com",
+                "geetest.datasink.sensorsdata.cn"
             ],
             "domain_suffix": ".geetest.com"
         }

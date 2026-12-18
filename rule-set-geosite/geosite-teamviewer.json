@@ -2,16 +2,16 @@
     "rules": [
         {
             "domain": [
-                "client-teamviewer-com.trafficmanager.net",
-                "teamviewer.com.cdn.cloudflare.net",
+                "teamviewer.cn",
                 "teamviewer.com",
                 "teamviewer.us",
-                "teamviewer.cn"
+                "client-teamviewer-com.trafficmanager.net",
+                "teamviewer.com.cdn.cloudflare.net"
             ],
             "domain_suffix": [
+                ".teamviewer.cn",
                 ".teamviewer.com",
-                ".teamviewer.us",
-                ".teamviewer.cn"
+                ".teamviewer.us"
             ]
         }
     ]

@@ -2,13 +2,13 @@
     "rules": [
         {
             "domain": [
-                "louisvuitton.com",
                 "louisvuitton.cn",
+                "louisvuitton.com",
                 "lvcampaign.com"
             ],
             "domain_suffix": [
-                ".louisvuitton.com",
                 ".louisvuitton.cn",
+                ".louisvuitton.com",
                 ".lvcampaign.com"
             ]
         }

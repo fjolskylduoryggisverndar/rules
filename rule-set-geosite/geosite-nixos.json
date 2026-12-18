@@ -2,33 +2,33 @@
     "rules": [
         {
             "domain": [
-                "nix-community.github.io",
+                "builtwithnix.org",
+                "cachix.org",
+                "mynixos.com",
+                "nix-community.org",
                 "nix.dev",
                 "nix.store",
                 "nixcon.org",
                 "nixcon2017.org",
                 "nixlang.com",
                 "nixos.org",
+                "nixos.wiki",
                 "nixpkgs.org",
-                "builtwithnix.org",
-                "cachix.org",
-                "mynixos.com",
-                "nix-community.org",
-                "nixos.wiki"
+                "nix-community.github.io"
             ],
             "domain_suffix": [
+                ".builtwithnix.org",
+                ".cachix.org",
+                ".mynixos.com",
+                ".nix-community.org",
                 ".nix.dev",
                 ".nix.store",
                 ".nixcon.org",
                 ".nixcon2017.org",
                 ".nixlang.com",
                 ".nixos.org",
-                ".nixpkgs.org",
-                ".builtwithnix.org",
-                ".cachix.org",
-                ".mynixos.com",
-                ".nix-community.org",
-                ".nixos.wiki"
+                ".nixos.wiki",
+                ".nixpkgs.org"
             ]
         }
     ]

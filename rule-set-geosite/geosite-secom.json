@@ -2,14 +2,14 @@
     "rules": [
         {
             "domain": [
-                "secomtrust.net",
+                "managedpki.ne.jp",
                 "secom.co.jp",
-                "managedpki.ne.jp"
+                "secomtrust.net"
             ],
             "domain_suffix": [
-                ".secomtrust.net",
+                ".managedpki.ne.jp",
                 ".secom.co.jp",
-                ".managedpki.ne.jp"
+                ".secomtrust.net"
             ]
         }
     ]

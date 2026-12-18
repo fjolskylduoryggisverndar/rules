@@ -2,12 +2,12 @@
     "rules": [
         {
             "domain": [
-                "hongkongpost.gov.hk",
-                "ecert.gov.hk"
+                "ecert.gov.hk",
+                "hongkongpost.gov.hk"
             ],
             "domain_suffix": [
-                ".hongkongpost.gov.hk",
-                ".ecert.gov.hk"
+                ".ecert.gov.hk",
+                ".hongkongpost.gov.hk"
             ]
         }
     ]

@@ -2,14 +2,14 @@
     "rules": [
         {
             "domain": [
-                "clearasil.us",
                 "clearasil.cn",
-                "clearasil.com.cn"
+                "clearasil.com.cn",
+                "clearasil.us"
             ],
             "domain_suffix": [
-                ".clearasil.us",
                 ".clearasil.cn",
-                ".clearasil.com.cn"
+                ".clearasil.com.cn",
+                ".clearasil.us"
             ]
         }
     ]

@@ -2,14 +2,14 @@
     "rules": [
         {
             "domain": [
-                "nga.cn",
                 "178.com",
+                "nga.cn",
                 "ngabbs.com",
                 "ngacn.cc"
             ],
             "domain_suffix": [
-                ".nga.cn",
                 ".178.com",
+                ".nga.cn",
                 ".ngabbs.com",
                 ".ngacn.cc"
             ]

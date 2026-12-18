@@ -2,12 +2,12 @@
     "rules": [
         {
             "domain": [
-                "mydirtyhobby.com",
-                "mdhcdn.com"
+                "mdhcdn.com",
+                "mydirtyhobby.com"
             ],
             "domain_suffix": [
-                ".mydirtyhobby.com",
-                ".mdhcdn.com"
+                ".mdhcdn.com",
+                ".mydirtyhobby.com"
             ]
         }
     ]

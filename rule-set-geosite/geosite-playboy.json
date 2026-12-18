@@ -3,13 +3,13 @@
         {
             "domain": [
                 "playboy.com",
-                "playboyplus.com",
-                "playboy.com.uk"
+                "playboy.com.uk",
+                "playboyplus.com"
             ],
             "domain_suffix": [
                 ".playboy.com",
-                ".playboyplus.com",
-                ".playboy.com.uk"
+                ".playboy.com.uk",
+                ".playboyplus.com"
             ]
         }
     ]

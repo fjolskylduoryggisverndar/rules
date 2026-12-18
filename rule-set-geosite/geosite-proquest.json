@@ -2,12 +2,12 @@
     "rules": [
         {
             "domain": [
-                "serialssolutions.com",
-                "proquest.com"
+                "proquest.com",
+                "serialssolutions.com"
             ],
             "domain_suffix": [
-                ".serialssolutions.com",
-                ".proquest.com"
+                ".proquest.com",
+                ".serialssolutions.com"
             ]
         }
     ]

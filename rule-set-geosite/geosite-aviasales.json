@@ -2,14 +2,14 @@
     "rules": [
         {
             "domain": [
-                "avs.io",
+                "aviasales.com",
                 "aviasales.ru",
-                "aviasales.com"
+                "avs.io"
             ],
             "domain_suffix": [
-                ".avs.io",
+                ".aviasales.com",
                 ".aviasales.ru",
-                ".aviasales.com"
+                ".avs.io"
             ]
         }
     ]

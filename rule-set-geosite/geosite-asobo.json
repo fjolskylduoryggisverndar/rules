@@ -2,9 +2,9 @@
     "rules": [
         {
             "domain": [
-                "flightsimulator.azureedge.net",
                 "asobostudio.com",
-                "flightsimulator.com"
+                "flightsimulator.com",
+                "flightsimulator.azureedge.net"
             ],
             "domain_suffix": [
                 ".asobostudio.com",

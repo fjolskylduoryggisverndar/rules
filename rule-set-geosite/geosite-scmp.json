@@ -2,12 +2,12 @@
     "rules": [
         {
             "domain": [
-                "scmp.com",
-                "i-scmp.com"
+                "i-scmp.com",
+                "scmp.com"
             ],
             "domain_suffix": [
-                ".scmp.com",
-                ".i-scmp.com"
+                ".i-scmp.com",
+                ".scmp.com"
             ]
         }
     ]

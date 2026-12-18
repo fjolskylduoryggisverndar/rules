@@ -2,8 +2,8 @@
     "rules": [
         {
             "domain": [
-                "deutschewelle.h-cdn.com",
-                "dw.com"
+                "dw.com",
+                "deutschewelle.h-cdn.com"
             ],
             "domain_suffix": ".dw.com"
         }

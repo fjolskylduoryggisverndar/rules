@@ -2,10 +2,10 @@
     "rules": [
         {
             "domain": [
-                "pubg1.battleye.com",
                 "kraftonde.com",
                 "playbattlegrounds.com",
-                "pubg.com"
+                "pubg.com",
+                "pubg1.battleye.com"
             ],
             "domain_suffix": [
                 ".kraftonde.com",

@@ -2,14 +2,14 @@
     "rules": [
         {
             "domain": [
+                "identrust.co.uk",
                 "identrust.com",
-                "identrust.net",
-                "identrust.co.uk"
+                "identrust.net"
             ],
             "domain_suffix": [
+                ".identrust.co.uk",
                 ".identrust.com",
-                ".identrust.net",
-                ".identrust.co.uk"
+                ".identrust.net"
             ]
         }
     ]

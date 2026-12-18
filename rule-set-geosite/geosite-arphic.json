@@ -3,15 +3,15 @@
         {
             "domain": [
                 "arphic.com",
-                "ifontcloud.com",
                 "arphic.com.cn",
-                "arphic.com.tw"
+                "arphic.com.tw",
+                "ifontcloud.com"
             ],
             "domain_suffix": [
                 ".arphic.com",
-                ".ifontcloud.com",
                 ".arphic.com.cn",
-                ".arphic.com.tw"
+                ".arphic.com.tw",
+                ".ifontcloud.com"
             ]
         }
     ]

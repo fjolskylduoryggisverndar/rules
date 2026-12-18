@@ -2,9 +2,9 @@
     "rules": [
         {
             "domain": [
-                "htx.com",
                 "hbabit.com",
                 "hbfile.net",
+                "htx.com",
                 "huobi.com",
                 "huobi.me",
                 "huobi.pro",
@@ -14,9 +14,9 @@
                 "huobitoken.com"
             ],
             "domain_suffix": [
-                ".htx.com",
                 ".hbabit.com",
                 ".hbfile.net",
+                ".htx.com",
                 ".huobi.com",
                 ".huobi.me",
                 ".huobi.pro",

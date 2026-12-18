@@ -2,10 +2,10 @@
     "rules": [
         {
             "domain": [
-                "tmdb-image-prod.b-cdn.net",
-                "tmdb-web-image-prod.b-cdn.net",
                 "themoviedb.org",
-                "tmdb.org"
+                "tmdb.org",
+                "tmdb-image-prod.b-cdn.net",
+                "tmdb-web-image-prod.b-cdn.net"
             ],
             "domain_suffix": [
                 ".themoviedb.org",

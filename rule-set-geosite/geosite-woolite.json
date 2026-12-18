@@ -3,21 +3,21 @@
         {
             "domain": [
                 "woolite.ca",
+                "woolite.cn",
                 "woolite.com",
+                "woolite.com.cn",
                 "woolite.pl",
                 "woolite.us",
-                "woolitecarpet.com",
-                "woolite.cn",
-                "woolite.com.cn"
+                "woolitecarpet.com"
             ],
             "domain_suffix": [
                 ".woolite.ca",
+                ".woolite.cn",
                 ".woolite.com",
+                ".woolite.com.cn",
                 ".woolite.pl",
                 ".woolite.us",
-                ".woolitecarpet.com",
-                ".woolite.cn",
-                ".woolite.com.cn"
+                ".woolitecarpet.com"
             ]
         }
     ]

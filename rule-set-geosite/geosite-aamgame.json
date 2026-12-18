@@ -2,16 +2,16 @@
     "rules": [
         {
             "domain": [
-                "aamgame.net",
                 "aamgame.com",
                 "aamgame.mobi",
+                "aamgame.net",
                 "aamsmart.com",
                 "singworld.net"
             ],
             "domain_suffix": [
-                ".aamgame.net",
                 ".aamgame.com",
                 ".aamgame.mobi",
+                ".aamgame.net",
                 ".aamsmart.com",
                 ".singworld.net"
             ]

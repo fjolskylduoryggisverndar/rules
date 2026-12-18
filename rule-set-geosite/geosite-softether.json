@@ -2,12 +2,12 @@
     "rules": [
         {
             "domain": [
-                "softether.org",
-                "softether-download.com"
+                "softether-download.com",
+                "softether.org"
             ],
             "domain_suffix": [
-                ".softether.org",
-                ".softether-download.com"
+                ".softether-download.com",
+                ".softether.org"
             ]
         }
     ]

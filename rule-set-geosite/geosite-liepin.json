@@ -3,13 +3,13 @@
         {
             "domain": [
                 "liepin.com",
-                "lietou.com",
-                "lietou-static.com"
+                "lietou-static.com",
+                "lietou.com"
             ],
             "domain_suffix": [
                 ".liepin.com",
-                ".lietou.com",
-                ".lietou-static.com"
+                ".lietou-static.com",
+                ".lietou.com"
             ]
         }
     ]

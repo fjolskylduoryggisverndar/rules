@@ -11,8 +11,8 @@
                 "myssl.com",
                 "trustasia.cn",
                 "trustasia.com",
-                "trustasia.net",
-                "trustasia.com.cn"
+                "trustasia.com.cn",
+                "trustasia.net"
             ],
             "domain_suffix": [
                 ".51ssl.cn",
@@ -24,8 +24,8 @@
                 ".myssl.com",
                 ".trustasia.cn",
                 ".trustasia.com",
-                ".trustasia.net",
-                ".trustasia.com.cn"
+                ".trustasia.com.cn",
+                ".trustasia.net"
             ]
         }
     ]

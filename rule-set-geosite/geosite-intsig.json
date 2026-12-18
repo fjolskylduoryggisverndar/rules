@@ -2,17 +2,17 @@
     "rules": [
         {
             "domain": [
+                "camcard.com",
+                "camscanner.com",
                 "intsig.com",
                 "intsig.net",
-                "camscanner.com",
-                "camcard.com",
                 "qixin.com"
             ],
             "domain_suffix": [
+                ".camcard.com",
+                ".camscanner.com",
                 ".intsig.com",
                 ".intsig.net",
-                ".camscanner.com",
-                ".camcard.com",
                 ".qixin.com"
             ]
         }

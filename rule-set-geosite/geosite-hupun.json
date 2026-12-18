@@ -3,17 +3,17 @@
         {
             "domain": [
                 "hupun.com",
-                "newniu.com",
-                "wanliniu.com",
                 "hupun.com.cn",
-                "kata.com.cn"
+                "kata.com.cn",
+                "newniu.com",
+                "wanliniu.com"
             ],
             "domain_suffix": [
                 ".hupun.com",
-                ".newniu.com",
-                ".wanliniu.com",
                 ".hupun.com.cn",
-                ".kata.com.cn"
+                ".kata.com.cn",
+                ".newniu.com",
+                ".wanliniu.com"
             ]
         }
     ]

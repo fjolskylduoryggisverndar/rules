@@ -2,12 +2,12 @@
     "rules": [
         {
             "domain": [
-                "renren.com",
-                "renren-inc.com"
+                "renren-inc.com",
+                "renren.com"
             ],
             "domain_suffix": [
-                ".renren.com",
-                ".renren-inc.com"
+                ".renren-inc.com",
+                ".renren.com"
             ]
         }
     ]

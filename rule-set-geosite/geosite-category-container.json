@@ -7,8 +7,8 @@
                 "ecr.aws",
                 "gcr.io",
                 "ghcr.io",
-                "quay.io",
                 "mcr.microsoft.com",
+                "quay.io",
                 "registry.gitlab.com",
                 "registry.k8s.io"
             ],
@@ -18,8 +18,8 @@
                 ".ecr.aws",
                 ".gcr.io",
                 ".ghcr.io",
-                ".quay.io",
                 ".mcr.microsoft.com",
+                ".quay.io",
                 ".registry.gitlab.com",
                 ".registry.k8s.io"
             ],

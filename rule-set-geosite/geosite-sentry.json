@@ -3,15 +3,15 @@
         {
             "domain": [
                 "getsentry.com",
+                "sentry-cdn.com",
                 "sentry.dev",
-                "sentry.io",
-                "sentry-cdn.com"
+                "sentry.io"
             ],
             "domain_suffix": [
                 ".getsentry.com",
+                ".sentry-cdn.com",
                 ".sentry.dev",
-                ".sentry.io",
-                ".sentry-cdn.com"
+                ".sentry.io"
             ]
         }
     ]

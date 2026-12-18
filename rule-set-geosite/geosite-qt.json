@@ -2,12 +2,12 @@
     "rules": [
         {
             "domain": [
-                "qt.io",
-                "qt-project.org"
+                "qt-project.org",
+                "qt.io"
             ],
             "domain_suffix": [
-                ".qt.io",
-                ".qt-project.org"
+                ".qt-project.org",
+                ".qt.io"
             ]
         }
     ]

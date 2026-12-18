@@ -10,8 +10,8 @@
                 "djiits.com",
                 "djiops.com",
                 "djiservice.org",
-                "skypixel.com",
-                "robomaster.com"
+                "robomaster.com",
+                "skypixel.com"
             ],
             "domain_suffix": [
                 ".dji.com",
@@ -22,8 +22,8 @@
                 ".djiits.com",
                 ".djiops.com",
                 ".djiservice.org",
-                ".skypixel.com",
-                ".robomaster.com"
+                ".robomaster.com",
+                ".skypixel.com"
             ]
         }
     ]

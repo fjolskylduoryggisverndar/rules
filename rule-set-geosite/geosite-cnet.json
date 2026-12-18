@@ -2,18 +2,18 @@
     "rules": [
         {
             "domain": [
+                "cnet.co.kr",
                 "cnet.com",
                 "cnet.de",
                 "cnetfrance.fr",
-                "download.com",
-                "cnet.co.kr"
+                "download.com"
             ],
             "domain_suffix": [
+                ".cnet.co.kr",
                 ".cnet.com",
                 ".cnet.de",
                 ".cnetfrance.fr",
-                ".download.com",
-                ".cnet.co.kr"
+                ".download.com"
             ]
         }
     ]

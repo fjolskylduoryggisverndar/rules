@@ -2,11 +2,11 @@
     "rules": [
         {
             "domain": [
-                "prodforza.blob.core.windows.net",
                 "forza.net",
                 "forzamotorsport.net",
                 "forzaracingchampionship.com",
-                "forzarc.com"
+                "forzarc.com",
+                "prodforza.blob.core.windows.net"
             ],
             "domain_suffix": [
                 ".forza.net",

@@ -2,17 +2,17 @@
     "rules": [
         {
             "domain": [
+                "panasonic.cn",
                 "panasonic.com",
                 "panasonic.jp",
-                "technics.com",
-                "panasonic.cn"
+                "technics.com"
             ],
             "domain_suffix": [
                 ".panasonic",
+                ".panasonic.cn",
                 ".panasonic.com",
                 ".panasonic.jp",
-                ".technics.com",
-                ".panasonic.cn"
+                ".technics.com"
             ]
         }
     ]

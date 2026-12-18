@@ -2,8 +2,8 @@
     "rules": [
         {
             "domain": [
-                "i.jeded.com",
-                "subscene.com"
+                "subscene.com",
+                "i.jeded.com"
             ],
             "domain_suffix": ".subscene.com"
         }

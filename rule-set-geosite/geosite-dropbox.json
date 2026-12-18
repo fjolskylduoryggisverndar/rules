@@ -2,8 +2,6 @@
     "rules": [
         {
             "domain": [
-                "dropbox.zendesk.com",
-                "paper-attachments.s3.amazonaws.com",
                 "addtodropbox.com",
                 "dash.ai",
                 "db.tt",
@@ -26,7 +24,9 @@
                 "dropboxusercontent.com",
                 "getdropbox.com",
                 "hellofax.com",
-                "hellosign.com"
+                "hellosign.com",
+                "dropbox.zendesk.com",
+                "paper-attachments.s3.amazonaws.com"
             ],
             "domain_suffix": [
                 ".addtodropbox.com",

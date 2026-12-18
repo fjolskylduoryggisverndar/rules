@@ -2,11 +2,9 @@
     "rules": [
         {
             "domain": [
-                "cbsi.live.ott.irdeto.com",
-                "cbsplaylistserver.aws.syncbak.com",
-                "cbsservice.aws.syncbak.com",
-                "link.theplatform.com",
+                "amlg.io",
                 "cbs.com",
+                "cbsaavideo.com",
                 "cbscorporation.com",
                 "cbsi.com",
                 "cbsi.video",
@@ -21,19 +19,23 @@
                 "cbssports.com",
                 "cbsstatic.com",
                 "cbssvideo.com",
+                "mtvnservices.com",
+                "paramount.com",
+                "paramountplus.com",
+                "pplusstatic.com",
                 "viacbs.com",
                 "viacom.com",
                 "viacomcbs.com",
                 "viacomcbspressexpress.com",
-                "paramount.com",
-                "amlg.io",
-                "cbsaavideo.com",
-                "mtvnservices.com",
-                "paramountplus.com",
-                "pplusstatic.com"
+                "cbsi.live.ott.irdeto.com",
+                "cbsplaylistserver.aws.syncbak.com",
+                "cbsservice.aws.syncbak.com",
+                "link.theplatform.com"
             ],
             "domain_suffix": [
+                ".amlg.io",
                 ".cbs.com",
+                ".cbsaavideo.com",
                 ".cbscorporation.com",
                 ".cbsi.com",
                 ".cbsi.video",
@@ -48,16 +50,14 @@
                 ".cbssports.com",
                 ".cbsstatic.com",
                 ".cbssvideo.com",
+                ".mtvnservices.com",
+                ".paramount.com",
+                ".paramountplus.com",
+                ".pplusstatic.com",
                 ".viacbs.com",
                 ".viacom.com",
                 ".viacomcbs.com",
-                ".viacomcbspressexpress.com",
-                ".paramount.com",
-                ".amlg.io",
-                ".cbsaavideo.com",
-                ".mtvnservices.com",
-                ".paramountplus.com",
-                ".pplusstatic.com"
+                ".viacomcbspressexpress.com"
             ]
         }
     ]

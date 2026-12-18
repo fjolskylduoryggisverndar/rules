@@ -2,18 +2,18 @@
     "rules": [
         {
             "domain": [
-                "oschina.net",
                 "gitee.com",
                 "gitee.io",
                 "giteeusercontent.com",
-                "moark.com"
+                "moark.com",
+                "oschina.net"
             ],
             "domain_suffix": [
-                ".oschina.net",
                 ".gitee.com",
                 ".gitee.io",
                 ".giteeusercontent.com",
-                ".moark.com"
+                ".moark.com",
+                ".oschina.net"
             ]
         }
     ]

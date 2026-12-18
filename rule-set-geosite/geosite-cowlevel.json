@@ -2,12 +2,12 @@
     "rules": [
         {
             "domain": [
-                "cowlevel.net",
-                "cdncl.net"
+                "cdncl.net",
+                "cowlevel.net"
             ],
             "domain_suffix": [
-                ".cowlevel.net",
-                ".cdncl.net"
+                ".cdncl.net",
+                ".cowlevel.net"
             ]
         }
     ]

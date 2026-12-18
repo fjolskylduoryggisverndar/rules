@@ -2,7 +2,6 @@
     "rules": [
         {
             "domain": [
-                "himalaya-exchange.zendesk.com",
                 "g-tvapp.com",
                 "gclubs.com",
                 "gettr.com",
@@ -20,9 +19,10 @@
                 "nfscdict.com",
                 "nfscofficial.com",
                 "rexcha.com",
-                "yiqiedoushiganggangkaishi.org",
                 "rolfoundation.org",
-                "rolsociety.org"
+                "rolsociety.org",
+                "yiqiedoushiganggangkaishi.org",
+                "himalaya-exchange.zendesk.com"
             ],
             "domain_suffix": [
                 ".g-tvapp.com",
@@ -42,9 +42,9 @@
                 ".nfscdict.com",
                 ".nfscofficial.com",
                 ".rexcha.com",
-                ".yiqiedoushiganggangkaishi.org",
                 ".rolfoundation.org",
-                ".rolsociety.org"
+                ".rolsociety.org",
+                ".yiqiedoushiganggangkaishi.org"
             ]
         }
     ]

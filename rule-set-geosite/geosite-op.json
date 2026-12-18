@@ -2,8 +2,8 @@
     "rules": [
         {
             "domain": [
-                "opgg-static.akamaized.net",
-                "op.gg"
+                "op.gg",
+                "opgg-static.akamaized.net"
             ],
             "domain_suffix": ".op.gg"
         }

@@ -2,12 +2,12 @@
     "rules": [
         {
             "domain": [
-                "showtimeanytime.com",
-                "showtime.com"
+                "showtime.com",
+                "showtimeanytime.com"
             ],
             "domain_suffix": [
-                ".showtimeanytime.com",
-                ".showtime.com"
+                ".showtime.com",
+                ".showtimeanytime.com"
             ]
         }
     ]

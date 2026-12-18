@@ -2,8 +2,8 @@
     "rules": [
         {
             "domain": [
-                "public-us-pingsx.api.clonoth.com",
-                "ping.sx"
+                "ping.sx",
+                "public-us-pingsx.api.clonoth.com"
             ],
             "domain_suffix": ".ping.sx"
         }

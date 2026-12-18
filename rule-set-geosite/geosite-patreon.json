@@ -2,10 +2,10 @@
     "rules": [
         {
             "domain": [
-                "live-patreon-marketing.pantheonsite.io",
                 "patreon.com",
                 "patreoncommunity.com",
-                "patreonusercontent.com"
+                "patreonusercontent.com",
+                "live-patreon-marketing.pantheonsite.io"
             ],
             "domain_suffix": [
                 ".patreon.com",

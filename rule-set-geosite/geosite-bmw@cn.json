@@ -2,14 +2,14 @@
     "rules": [
         {
             "domain": [
-                "bmw.com.cn",
                 "alphabet.com.cn",
-                "alphabet.net.cn"
+                "alphabet.net.cn",
+                "bmw.com.cn"
             ],
             "domain_suffix": [
-                ".bmw.com.cn",
                 ".alphabet.com.cn",
-                ".alphabet.net.cn"
+                ".alphabet.net.cn",
+                ".bmw.com.cn"
             ]
         }
     ]

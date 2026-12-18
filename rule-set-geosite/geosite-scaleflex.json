@@ -2,14 +2,14 @@
     "rules": [
         {
             "domain": [
-                "scaleflex.com",
                 "cloudimage.io",
-                "cloudimg.io"
+                "cloudimg.io",
+                "scaleflex.com"
             ],
             "domain_suffix": [
-                ".scaleflex.com",
                 ".cloudimage.io",
-                ".cloudimg.io"
+                ".cloudimg.io",
+                ".scaleflex.com"
             ]
         }
     ]

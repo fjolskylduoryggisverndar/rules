@@ -2,12 +2,12 @@
     "rules": [
         {
             "domain": [
-                "pubmatic.com",
-                "pubmatic.co.jp"
+                "pubmatic.co.jp",
+                "pubmatic.com"
             ],
             "domain_suffix": [
-                ".pubmatic.com",
-                ".pubmatic.co.jp"
+                ".pubmatic.co.jp",
+                ".pubmatic.com"
             ]
         }
     ]

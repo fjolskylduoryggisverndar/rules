@@ -2,12 +2,12 @@
     "rules": [
         {
             "domain": [
-                "edx.org",
-                "edx-cdn.org"
+                "edx-cdn.org",
+                "edx.org"
             ],
             "domain_suffix": [
-                ".edx.org",
-                ".edx-cdn.org"
+                ".edx-cdn.org",
+                ".edx.org"
             ]
         }
     ]

@@ -4,18 +4,18 @@
             "domain": [
                 "oreil.ly",
                 "oreilly.com",
+                "oreilly.com.cn",
                 "oreilly.review",
                 "oreillystatic.com",
-                "orl.ly",
-                "oreilly.com.cn"
+                "orl.ly"
             ],
             "domain_suffix": [
                 ".oreil.ly",
                 ".oreilly.com",
+                ".oreilly.com.cn",
                 ".oreilly.review",
                 ".oreillystatic.com",
-                ".orl.ly",
-                ".oreilly.com.cn"
+                ".orl.ly"
             ]
         }
     ]

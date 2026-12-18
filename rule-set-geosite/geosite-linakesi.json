@@ -2,16 +2,16 @@
     "rules": [
         {
             "domain": [
-                "linakesi.com",
-                "linakesi.cn",
+                "heiyu.space",
                 "lazycat.cloud",
-                "heiyu.space"
+                "linakesi.cn",
+                "linakesi.com"
             ],
             "domain_suffix": [
-                ".linakesi.com",
-                ".linakesi.cn",
+                ".heiyu.space",
                 ".lazycat.cloud",
-                ".heiyu.space"
+                ".linakesi.cn",
+                ".linakesi.com"
             ]
         }
     ]

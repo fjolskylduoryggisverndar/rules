@@ -3,20 +3,20 @@
         {
             "domain": [
                 "chimeforchange.org",
+                "gucci.cn",
                 "gucci.com",
                 "guccimuseo.com",
                 "guccitimeless.com",
-                "regiongold.com",
-                "gucci.cn"
+                "regiongold.com"
             ],
             "domain_suffix": [
-                ".gucci",
                 ".chimeforchange.org",
+                ".gucci",
+                ".gucci.cn",
                 ".gucci.com",
                 ".guccimuseo.com",
                 ".guccitimeless.com",
-                ".regiongold.com",
-                ".gucci.cn"
+                ".regiongold.com"
             ]
         }
     ]

@@ -18,12 +18,12 @@
                 "readnovel.com",
                 "rongshuxia.com",
                 "tingbook.com",
+                "webnovel.com",
                 "xs.cn",
                 "xs8.cn",
                 "xxsy.net",
                 "xxsypro.com",
-                "yuewen.com",
-                "webnovel.com"
+                "yuewen.com"
             ],
             "domain_suffix": [
                 ".aireads.cn",
@@ -42,12 +42,12 @@
                 ".readnovel.com",
                 ".rongshuxia.com",
                 ".tingbook.com",
+                ".webnovel.com",
                 ".xs.cn",
                 ".xs8.cn",
                 ".xxsy.net",
                 ".xxsypro.com",
-                ".yuewen.com",
-                ".webnovel.com"
+                ".yuewen.com"
             ]
         }
     ]

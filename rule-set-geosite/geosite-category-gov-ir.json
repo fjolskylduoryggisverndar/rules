@@ -2,11 +2,11 @@
     "rules": [
         {
             "domain": [
-                "gov.ir",
-                "mporg.ir",
+                "adliran.ir",
+                "agrieng.org",
                 "bazresi.ir",
                 "bia-judiciary.ir",
-                "shora-gc.ir",
+                "budget.imo.org.ir",
                 "dadiran.ir",
                 "dadsara.ir",
                 "dadsetani.ir",
@@ -16,12 +16,12 @@
                 "dolat.ir",
                 "eadl.ir",
                 "enamad.ir",
-                "agrieng.org",
+                "gov.ir",
+                "hadafmandi.ir",
                 "intamedia.ir",
-                "adliran.ir",
                 "irimo.ir",
                 "moi.ir",
-                "hadafmandi.ir",
+                "mporg.ir",
                 "parliran.ir",
                 "post.ir",
                 "president.ir",
@@ -30,14 +30,14 @@
                 "samandehi.ir",
                 "samanese.ir",
                 "sccr.ir",
-                "budget.imo.org.ir"
+                "shora-gc.ir"
             ],
             "domain_suffix": [
-                ".gov.ir",
-                ".mporg.ir",
+                ".adliran.ir",
+                ".agrieng.org",
                 ".bazresi.ir",
                 ".bia-judiciary.ir",
-                ".shora-gc.ir",
+                ".budget.imo.org.ir",
                 ".dadiran.ir",
                 ".dadsara.ir",
                 ".dadsetani.ir",
@@ -47,12 +47,12 @@
                 ".dolat.ir",
                 ".eadl.ir",
                 ".enamad.ir",
-                ".agrieng.org",
+                ".gov.ir",
+                ".hadafmandi.ir",
                 ".intamedia.ir",
-                ".adliran.ir",
                 ".irimo.ir",
                 ".moi.ir",
-                ".hadafmandi.ir",
+                ".mporg.ir",
                 ".parliran.ir",
                 ".post.ir",
                 ".president.ir",
@@ -61,7 +61,7 @@
                 ".samandehi.ir",
                 ".samanese.ir",
                 ".sccr.ir",
-                ".budget.imo.org.ir"
+                ".shora-gc.ir"
             ]
         }
     ]

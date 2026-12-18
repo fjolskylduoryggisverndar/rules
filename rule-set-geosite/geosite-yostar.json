@@ -2,26 +2,26 @@
     "rules": [
         {
             "domain": [
-                "yo-star.com",
-                "yostar.net",
-                "yostarplat.com",
                 "stargazer-games.com",
                 "stellasora.global",
                 "stellasora.jp",
-                "yostar.co.jp",
+                "yo-star.com",
                 "yostar-pictures.co.jp",
-                "yostar.cn"
+                "yostar.cn",
+                "yostar.co.jp",
+                "yostar.net",
+                "yostarplat.com"
             ],
             "domain_suffix": [
-                ".yo-star.com",
-                ".yostar.net",
-                ".yostarplat.com",
                 ".stargazer-games.com",
                 ".stellasora.global",
                 ".stellasora.jp",
-                ".yostar.co.jp",
+                ".yo-star.com",
                 ".yostar-pictures.co.jp",
-                ".yostar.cn"
+                ".yostar.cn",
+                ".yostar.co.jp",
+                ".yostar.net",
+                ".yostarplat.com"
             ]
         }
     ]

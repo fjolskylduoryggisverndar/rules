@@ -3,15 +3,15 @@
         {
             "domain": [
                 "asus.com",
+                "asus.com.cn",
                 "asuscloud.com",
-                "asuswebstorage.com",
-                "asus.com.cn"
+                "asuswebstorage.com"
             ],
             "domain_suffix": [
                 ".asus.com",
+                ".asus.com.cn",
                 ".asuscloud.com",
-                ".asuswebstorage.com",
-                ".asus.com.cn"
+                ".asuswebstorage.com"
             ]
         }
     ]

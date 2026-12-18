@@ -2,7 +2,6 @@
     "rules": [
         {
             "domain": [
-                "developers.facebook.com",
                 "accountkit.com",
                 "atscaleconference.com",
                 "botorch.org",
@@ -45,7 +44,8 @@
                 "rocksdb.com",
                 "rocksdb.net",
                 "rocksdb.org",
-                "yogalayout.com"
+                "yogalayout.com",
+                "developers.facebook.com"
             ],
             "domain_suffix": [
                 ".accountkit.com",

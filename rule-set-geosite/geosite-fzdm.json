@@ -2,12 +2,12 @@
     "rules": [
         {
             "domain": [
-                "fzdm.com",
-                "fffdm.com"
+                "fffdm.com",
+                "fzdm.com"
             ],
             "domain_suffix": [
-                ".fzdm.com",
-                ".fffdm.com"
+                ".fffdm.com",
+                ".fzdm.com"
             ]
         }
     ]

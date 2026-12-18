@@ -2,12 +2,12 @@
     "rules": [
         {
             "domain": [
-                "kubernetes.io",
-                "k8s.io"
+                "k8s.io",
+                "kubernetes.io"
             ],
             "domain_suffix": [
-                ".kubernetes.io",
-                ".k8s.io"
+                ".k8s.io",
+                ".kubernetes.io"
             ]
         }
     ]

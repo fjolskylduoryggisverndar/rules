@@ -2,22 +2,22 @@
     "rules": [
         {
             "domain": [
-                "skyperfectjsat.space",
-                "sptvbroadcast.com",
-                "spcc-sp.com",
                 "hominis.media",
                 "jsati.com",
                 "jsatmobile.com",
-                "skyperfectv.co.jp"
+                "skyperfectjsat.space",
+                "skyperfectv.co.jp",
+                "spcc-sp.com",
+                "sptvbroadcast.com"
             ],
             "domain_suffix": [
-                ".skyperfectjsat.space",
-                ".sptvbroadcast.com",
-                ".spcc-sp.com",
                 ".hominis.media",
                 ".jsati.com",
                 ".jsatmobile.com",
-                ".skyperfectv.co.jp"
+                ".skyperfectjsat.space",
+                ".skyperfectv.co.jp",
+                ".spcc-sp.com",
+                ".sptvbroadcast.com"
             ]
         }
     ]

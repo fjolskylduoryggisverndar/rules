@@ -2,12 +2,12 @@
     "rules": [
         {
             "domain": [
-                "newisiknowledge.com",
-                "isiknowledge.com"
+                "isiknowledge.com",
+                "newisiknowledge.com"
             ],
             "domain_suffix": [
-                ".newisiknowledge.com",
-                ".isiknowledge.com"
+                ".isiknowledge.com",
+                ".newisiknowledge.com"
             ]
         }
     ]

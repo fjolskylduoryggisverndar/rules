@@ -2,22 +2,22 @@
     "rules": [
         {
             "domain": [
-                "client-teamviewer-com.trafficmanager.net",
-                "teamviewer.com.cdn.cloudflare.net",
                 "anydesk.com",
                 "nomachine.com",
                 "rustdesk.com",
+                "teamviewer.cn",
                 "teamviewer.com",
                 "teamviewer.us",
-                "teamviewer.cn"
+                "client-teamviewer-com.trafficmanager.net",
+                "teamviewer.com.cdn.cloudflare.net"
             ],
             "domain_suffix": [
                 ".anydesk.com",
                 ".nomachine.com",
                 ".rustdesk.com",
+                ".teamviewer.cn",
                 ".teamviewer.com",
-                ".teamviewer.us",
-                ".teamviewer.cn"
+                ".teamviewer.us"
             ]
         }
     ]

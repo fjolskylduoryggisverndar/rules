@@ -2,6 +2,10 @@
     "rules": [
         {
             "domain": [
+                "apple.www.letv.com",
+                "ark.letv.com",
+                "dc.letv.com",
+                "g3.letv.com",
                 "le.com",
                 "leautolink.com",
                 "lecloud.com",
@@ -10,13 +14,13 @@
                 "leso.cn",
                 "letv.com",
                 "letvcdn.com",
-                "letvimg.com",
-                "apple.www.letv.com",
-                "ark.letv.com",
-                "dc.letv.com",
-                "g3.letv.com"
+                "letvimg.com"
             ],
             "domain_suffix": [
+                ".apple.www.letv.com",
+                ".ark.letv.com",
+                ".dc.letv.com",
+                ".g3.letv.com",
                 ".le.com",
                 ".leautolink.com",
                 ".lecloud.com",
@@ -25,11 +29,7 @@
                 ".leso.cn",
                 ".letv.com",
                 ".letvcdn.com",
-                ".letvimg.com",
-                ".apple.www.letv.com",
-                ".ark.letv.com",
-                ".dc.letv.com",
-                ".g3.letv.com"
+                ".letvimg.com"
             ]
         }
     ]

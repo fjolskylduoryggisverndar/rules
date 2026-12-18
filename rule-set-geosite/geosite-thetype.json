@@ -2,14 +2,14 @@
     "rules": [
         {
             "domain": [
+                "thetype.cloud",
                 "thetype.com",
-                "typeisbeautiful.com",
-                "thetype.cloud"
+                "typeisbeautiful.com"
             ],
             "domain_suffix": [
+                ".thetype.cloud",
                 ".thetype.com",
-                ".typeisbeautiful.com",
-                ".thetype.cloud"
+                ".typeisbeautiful.com"
             ]
         }
     ]

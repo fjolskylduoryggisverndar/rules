@@ -2,18 +2,18 @@
     "rules": [
         {
             "domain": [
+                "aki-game.net",
+                "aki-game2.net",
                 "kurogame-service.com",
                 "kurogame.net",
-                "kurogames.net",
-                "aki-game.net",
-                "aki-game2.net"
+                "kurogames.net"
             ],
             "domain_suffix": [
+                ".aki-game.net",
+                ".aki-game2.net",
                 ".kurogame-service.com",
                 ".kurogame.net",
-                ".kurogames.net",
-                ".aki-game.net",
-                ".aki-game2.net"
+                ".kurogames.net"
             ]
         }
     ]

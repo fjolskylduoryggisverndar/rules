@@ -2,17 +2,17 @@
     "rules": [
         {
             "domain": [
-                "gitlab-assets.oss-cn-hongkong.aliyuncs.com",
+                "gitlab-static.net",
                 "gitlab.com",
                 "gitlab.io",
                 "gitlab.net",
-                "gitlab-static.net"
+                "gitlab-assets.oss-cn-hongkong.aliyuncs.com"
             ],
             "domain_suffix": [
+                ".gitlab-static.net",
                 ".gitlab.com",
                 ".gitlab.io",
-                ".gitlab.net",
-                ".gitlab-static.net"
+                ".gitlab.net"
             ]
         }
     ]

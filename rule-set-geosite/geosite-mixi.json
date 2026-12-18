@@ -2,14 +2,14 @@
     "rules": [
         {
             "domain": [
+                "mixi.co.jp",
                 "mixi.jp",
-                "mixi.net",
-                "mixi.co.jp"
+                "mixi.net"
             ],
             "domain_suffix": [
+                ".mixi.co.jp",
                 ".mixi.jp",
-                ".mixi.net",
-                ".mixi.co.jp"
+                ".mixi.net"
             ]
         }
     ]

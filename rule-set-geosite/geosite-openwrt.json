@@ -2,12 +2,12 @@
     "rules": [
         {
             "domain": [
-                "openwrt.org",
-                "lede-project.org"
+                "lede-project.org",
+                "openwrt.org"
             ],
             "domain_suffix": [
-                ".openwrt.org",
-                ".lede-project.org"
+                ".lede-project.org",
+                ".openwrt.org"
             ]
         }
     ]

@@ -2,12 +2,12 @@
     "rules": [
         {
             "domain": [
-                "linux.do",
-                "ldstatic.com"
+                "ldstatic.com",
+                "linux.do"
             ],
             "domain_suffix": [
-                ".linux.do",
-                ".ldstatic.com"
+                ".ldstatic.com",
+                ".linux.do"
             ]
         }
     ]

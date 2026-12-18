@@ -2,8 +2,6 @@
     "rules": [
         {
             "domain": [
-                "p3-novel.byteimg.com",
-                "p6-novel.byteimg.com",
                 "activity-zhendingtech.com",
                 "changdunovel.com",
                 "fanqiecopyright.com",
@@ -43,7 +41,9 @@
                 "log5-applog-hl.fqnovel.com",
                 "log5-applog.fqnovel.com",
                 "p3-ad-sign.byteimg.com",
+                "p3-novel.byteimg.com",
                 "p6-ad-sign.byteimg.com",
+                "p6-novel.byteimg.com",
                 "p9-ad-sign.byteimg.com",
                 "rtlog3-applog-hl.fqnovel.com",
                 "rtlog3-applog.fqnovel.com",

@@ -3,13 +3,13 @@
         {
             "domain": [
                 "hugecore.net",
-                "shareintelli.com",
-                "mojidict.com"
+                "mojidict.com",
+                "shareintelli.com"
             ],
             "domain_suffix": [
                 ".hugecore.net",
-                ".shareintelli.com",
-                ".mojidict.com"
+                ".mojidict.com",
+                ".shareintelli.com"
             ]
         }
     ]

@@ -2,8 +2,8 @@
     "rules": [
         {
             "domain": [
-                "beisen.com",
                 "beisen.cn",
+                "beisen.com",
                 "beisenapp.com",
                 "beisencloud.com",
                 "beisenpaas.com",
@@ -12,8 +12,8 @@
                 "zhiye.com"
             ],
             "domain_suffix": [
-                ".beisen.com",
                 ".beisen.cn",
+                ".beisen.com",
                 ".beisenapp.com",
                 ".beisencloud.com",
                 ".beisenpaas.com",

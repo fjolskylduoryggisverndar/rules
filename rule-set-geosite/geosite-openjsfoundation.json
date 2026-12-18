@@ -2,8 +2,6 @@
     "rules": [
         {
             "domain": [
-                "amp.akamaized.net",
-                "openjsf.org",
                 "amp.dev",
                 "ampproject.com",
                 "ampproject.net",
@@ -14,10 +12,11 @@
                 "jqueryui.com",
                 "mochajs.org",
                 "nodejs.org",
+                "openjsf.org",
+                "amp.akamaized.net",
                 "cdn.ampproject.org"
             ],
             "domain_suffix": [
-                ".openjsf.org",
                 ".amp.dev",
                 ".ampproject.com",
                 ".ampproject.net",
@@ -27,7 +26,8 @@
                 ".jquerymobile.com",
                 ".jqueryui.com",
                 ".mochajs.org",
-                ".nodejs.org"
+                ".nodejs.org",
+                ".openjsf.org"
             ]
         }
     ]

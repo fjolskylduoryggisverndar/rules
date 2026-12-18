@@ -2,7 +2,6 @@
     "rules": [
         {
             "domain": [
-                "zeenews-fonts.s3.amazonaws.com",
                 "bgr.in",
                 "bollywoodlife.com",
                 "careerfundas.com",
@@ -23,7 +22,8 @@
                 "zee.com",
                 "zeebiz.com",
                 "zeeentertainment.com",
-                "zeenews.com"
+                "zeenews.com",
+                "zeenews-fonts.s3.amazonaws.com"
             ],
             "domain_suffix": [
                 ".bgr.in",

@@ -3,14 +3,14 @@
         {
             "domain": [
                 "ccstatic.org",
-                "creativecommons.org",
                 "creativecommons.engineering",
+                "creativecommons.org",
                 "licensebuttons.net"
             ],
             "domain_suffix": [
                 ".ccstatic.org",
-                ".creativecommons.org",
                 ".creativecommons.engineering",
+                ".creativecommons.org",
                 ".licensebuttons.net"
             ]
         }

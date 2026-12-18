@@ -3,10 +3,13 @@
         {
             "domain": [
                 "mediawiki.org",
+                "toolforge.org",
+                "w.wiki",
                 "wikibooks.org",
                 "wikidata.org",
-                "wikimediafoundation.org",
                 "wikimedia.org",
+                "wikimediacloud.org",
+                "wikimediafoundation.org",
                 "wikinews.org",
                 "wikipedia.org",
                 "wikiquote.org",
@@ -14,19 +17,19 @@
                 "wikiversity.org",
                 "wikivoyage.org",
                 "wiktionary.org",
-                "wmfusercontent.org",
-                "w.wiki",
-                "toolforge.org",
-                "wikimediacloud.org",
                 "wmcloud.org",
-                "wmflabs.org"
+                "wmflabs.org",
+                "wmfusercontent.org"
             ],
             "domain_suffix": [
                 ".mediawiki.org",
+                ".toolforge.org",
+                ".w.wiki",
                 ".wikibooks.org",
                 ".wikidata.org",
-                ".wikimediafoundation.org",
                 ".wikimedia.org",
+                ".wikimediacloud.org",
+                ".wikimediafoundation.org",
                 ".wikinews.org",
                 ".wikipedia.org",
                 ".wikiquote.org",
@@ -34,12 +37,9 @@
                 ".wikiversity.org",
                 ".wikivoyage.org",
                 ".wiktionary.org",
-                ".wmfusercontent.org",
-                ".w.wiki",
-                ".toolforge.org",
-                ".wikimediacloud.org",
                 ".wmcloud.org",
-                ".wmflabs.org"
+                ".wmflabs.org",
+                ".wmfusercontent.org"
             ]
         }
     ]

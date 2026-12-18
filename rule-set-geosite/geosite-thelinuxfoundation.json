@@ -2,12 +2,6 @@
     "rules": [
         {
             "domain": [
-                "amp.akamaized.net",
-                "lfai.foundation",
-                "linuxfoundation.org",
-                "kernel.org",
-                "linux.org",
-                "openjsf.org",
                 "amp.dev",
                 "ampproject.com",
                 "ampproject.net",
@@ -16,16 +10,17 @@
                 "jquery.com",
                 "jquerymobile.com",
                 "jqueryui.com",
+                "kernel.org",
+                "lfai.foundation",
+                "linux.org",
+                "linuxfoundation.org",
                 "mochajs.org",
                 "nodejs.org",
+                "openjsf.org",
+                "amp.akamaized.net",
                 "cdn.ampproject.org"
             ],
             "domain_suffix": [
-                ".lfai.foundation",
-                ".linuxfoundation.org",
-                ".kernel.org",
-                ".linux.org",
-                ".openjsf.org",
                 ".amp.dev",
                 ".ampproject.com",
                 ".ampproject.net",
@@ -34,8 +29,13 @@
                 ".jquery.com",
                 ".jquerymobile.com",
                 ".jqueryui.com",
+                ".kernel.org",
+                ".lfai.foundation",
+                ".linux.org",
+                ".linuxfoundation.org",
                 ".mochajs.org",
-                ".nodejs.org"
+                ".nodejs.org",
+                ".openjsf.org"
             ]
         }
     ]

@@ -2,12 +2,12 @@
     "rules": [
         {
             "domain": [
-                "theinitium.com",
-                "init.shop"
+                "init.shop",
+                "theinitium.com"
             ],
             "domain_suffix": [
-                ".theinitium.com",
-                ".init.shop"
+                ".init.shop",
+                ".theinitium.com"
             ]
         }
     ]

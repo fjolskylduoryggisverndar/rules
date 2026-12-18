@@ -2,15 +2,15 @@
     "rules": [
         {
             "domain": [
-                "imperial.insendi.com",
-                "imperialbusiness.school",
                 "ic.ac.uk",
-                "imperial.ac.uk"
+                "imperial.ac.uk",
+                "imperialbusiness.school",
+                "imperial.insendi.com"
             ],
             "domain_suffix": [
-                ".imperialbusiness.school",
                 ".ic.ac.uk",
-                ".imperial.ac.uk"
+                ".imperial.ac.uk",
+                ".imperialbusiness.school"
             ]
         }
     ]

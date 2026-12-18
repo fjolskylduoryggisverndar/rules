@@ -2,16 +2,16 @@
     "rules": [
         {
             "domain": [
-                "rutube.ru",
-                "rutubelist.ru",
                 "rtbcdn.ru",
-                "rutube.sport"
+                "rutube.ru",
+                "rutube.sport",
+                "rutubelist.ru"
             ],
             "domain_suffix": [
-                ".rutube.ru",
-                ".rutubelist.ru",
                 ".rtbcdn.ru",
-                ".rutube.sport"
+                ".rutube.ru",
+                ".rutube.sport",
+                ".rutubelist.ru"
             ]
         }
     ]

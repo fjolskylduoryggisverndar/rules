@@ -10,8 +10,8 @@
                 "fluxer.media",
                 "fluxer.tools",
                 "fluxerapp.com",
-                "fluxerstatus.com",
                 "fluxerstatic.com",
+                "fluxerstatus.com",
                 "fluxerusercontent.com"
             ],
             "domain_suffix": [
@@ -23,8 +23,8 @@
                 ".fluxer.media",
                 ".fluxer.tools",
                 ".fluxerapp.com",
-                ".fluxerstatus.com",
                 ".fluxerstatic.com",
+                ".fluxerstatus.com",
                 ".fluxerusercontent.com"
             ]
         }

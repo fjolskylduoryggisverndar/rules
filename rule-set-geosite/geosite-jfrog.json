@@ -2,15 +2,15 @@
     "rules": [
         {
             "domain": [
-                "d29vzk4ow07wi7.cloudfront.net",
+                "bintray.com",
                 "jfrog.com",
                 "jfrog.org",
-                "bintray.com"
+                "d29vzk4ow07wi7.cloudfront.net"
             ],
             "domain_suffix": [
+                ".bintray.com",
                 ".jfrog.com",
-                ".jfrog.org",
-                ".bintray.com"
+                ".jfrog.org"
             ]
         }
     ]

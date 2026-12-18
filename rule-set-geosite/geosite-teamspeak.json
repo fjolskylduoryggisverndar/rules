@@ -3,13 +3,13 @@
         {
             "domain": [
                 "myteamspeak.com",
-                "teamspeak.com",
-                "teamspeak-services.com"
+                "teamspeak-services.com",
+                "teamspeak.com"
             ],
             "domain_suffix": [
                 ".myteamspeak.com",
-                ".teamspeak.com",
-                ".teamspeak-services.com"
+                ".teamspeak-services.com",
+                ".teamspeak.com"
             ]
         }
     ]

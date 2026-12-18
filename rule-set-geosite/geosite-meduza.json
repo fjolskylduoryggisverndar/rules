@@ -2,12 +2,12 @@
     "rules": [
         {
             "domain": [
-                "meduza.io",
-                "meduza-flutter.firebaseapp.com"
+                "meduza-flutter.firebaseapp.com",
+                "meduza.io"
             ],
             "domain_suffix": [
-                ".meduza.io",
-                ".meduza-flutter.firebaseapp.com"
+                ".meduza-flutter.firebaseapp.com",
+                ".meduza.io"
             ]
         }
     ]

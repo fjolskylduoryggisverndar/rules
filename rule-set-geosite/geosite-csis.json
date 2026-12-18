@@ -2,8 +2,8 @@
     "rules": [
         {
             "domain": [
-                "csis-prod.s3.amazonaws.com",
-                "csis.org"
+                "csis.org",
+                "csis-prod.s3.amazonaws.com"
             ],
             "domain_suffix": ".csis.org"
         }

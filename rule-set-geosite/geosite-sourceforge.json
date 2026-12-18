@@ -2,16 +2,16 @@
     "rules": [
         {
             "domain": [
-                "sourceforge.com",
-                "sourceforge.net",
+                "fsdn.com",
                 "sf.net",
-                "fsdn.com"
+                "sourceforge.com",
+                "sourceforge.net"
             ],
             "domain_suffix": [
-                ".sourceforge.com",
-                ".sourceforge.net",
+                ".fsdn.com",
                 ".sf.net",
-                ".fsdn.com"
+                ".sourceforge.com",
+                ".sourceforge.net"
             ]
         }
     ]

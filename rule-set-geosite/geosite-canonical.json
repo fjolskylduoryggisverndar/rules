@@ -10,10 +10,10 @@
                 "launchpadlibrarian.org",
                 "snapcraft.io",
                 "snapstore.io",
+                "ubuntu-touch.io",
                 "ubuntu.com",
                 "ubuntu.net",
-                "ubuntuforums.org",
-                "ubuntu-touch.io"
+                "ubuntuforums.org"
             ],
             "domain_suffix": [
                 ".canonical.com",
@@ -24,10 +24,10 @@
                 ".launchpadlibrarian.org",
                 ".snapcraft.io",
                 ".snapstore.io",
+                ".ubuntu-touch.io",
                 ".ubuntu.com",
                 ".ubuntu.net",
-                ".ubuntuforums.org",
-                ".ubuntu-touch.io"
+                ".ubuntuforums.org"
             ]
         }
     ]

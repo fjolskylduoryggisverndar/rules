@@ -8,9 +8,9 @@
                 "hoyo.link",
                 "hoyolab.com",
                 "hoyoverse.com",
+                "log-upload-os.hoyoverse.com",
                 "n0vadesktop.com",
-                "zenlesszonezero.com",
-                "log-upload-os.hoyoverse.com"
+                "zenlesszonezero.com"
             ],
             "domain_suffix": [
                 ".genshinimpact.com",
@@ -19,9 +19,9 @@
                 ".hoyo.link",
                 ".hoyolab.com",
                 ".hoyoverse.com",
+                ".log-upload-os.hoyoverse.com",
                 ".n0vadesktop.com",
-                ".zenlesszonezero.com",
-                ".log-upload-os.hoyoverse.com"
+                ".zenlesszonezero.com"
             ]
         }
     ]

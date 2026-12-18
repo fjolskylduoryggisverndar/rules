@@ -2,12 +2,12 @@
     "rules": [
         {
             "domain": [
-                "typesquare.com",
-                "morisawa.co.jp"
+                "morisawa.co.jp",
+                "typesquare.com"
             ],
             "domain_suffix": [
-                ".typesquare.com",
-                ".morisawa.co.jp"
+                ".morisawa.co.jp",
+                ".typesquare.com"
             ]
         }
     ]

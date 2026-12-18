@@ -2,22 +2,22 @@
     "rules": [
         {
             "domain": [
-                "famima.vn",
                 "famifun.com.tw",
                 "family.co.jp",
                 "family.com.tw",
+                "familymart.com.cn",
                 "familymart.com.my",
                 "familymart.com.ph",
-                "familymart.com.cn"
+                "famima.vn"
             ],
             "domain_suffix": [
-                ".famima.vn",
                 ".famifun.com.tw",
                 ".family.co.jp",
                 ".family.com.tw",
+                ".familymart.com.cn",
                 ".familymart.com.my",
                 ".familymart.com.ph",
-                ".familymart.com.cn"
+                ".famima.vn"
             ]
         }
     ]

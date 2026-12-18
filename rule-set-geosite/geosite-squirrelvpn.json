@@ -2,12 +2,12 @@
     "rules": [
         {
             "domain": [
-                "squirrelvpn.com",
-                "squirrelgroup.net"
+                "squirrelgroup.net",
+                "squirrelvpn.com"
             ],
             "domain_suffix": [
-                ".squirrelvpn.com",
-                ".squirrelgroup.net"
+                ".squirrelgroup.net",
+                ".squirrelvpn.com"
             ]
         }
     ]

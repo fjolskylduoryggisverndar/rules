@@ -2,12 +2,12 @@
     "rules": [
         {
             "domain": [
-                "mapbox.com",
-                "mapbox.cn"
+                "mapbox.cn",
+                "mapbox.com"
             ],
             "domain_suffix": [
-                ".mapbox.com",
-                ".mapbox.cn"
+                ".mapbox.cn",
+                ".mapbox.com"
             ]
         }
     ]

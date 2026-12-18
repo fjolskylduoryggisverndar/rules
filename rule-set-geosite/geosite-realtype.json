@@ -2,12 +2,12 @@
     "rules": [
         {
             "domain": [
-                "realtype.jp",
-                "realtype.co.jp"
+                "realtype.co.jp",
+                "realtype.jp"
             ],
             "domain_suffix": [
-                ".realtype.jp",
-                ".realtype.co.jp"
+                ".realtype.co.jp",
+                ".realtype.jp"
             ]
         }
     ]

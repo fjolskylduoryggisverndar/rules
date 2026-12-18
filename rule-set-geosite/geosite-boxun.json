@@ -2,12 +2,12 @@
     "rules": [
         {
             "domain": [
-                "boxun.com",
-                "bowenpress.com"
+                "bowenpress.com",
+                "boxun.com"
             ],
             "domain_suffix": [
-                ".boxun.com",
-                ".bowenpress.com"
+                ".bowenpress.com",
+                ".boxun.com"
             ]
         }
     ]

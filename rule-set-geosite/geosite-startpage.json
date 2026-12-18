@@ -2,12 +2,12 @@
     "rules": [
         {
             "domain": [
-                "startpage.com",
-                "ixquick.com"
+                "ixquick.com",
+                "startpage.com"
             ],
             "domain_suffix": [
-                ".startpage.com",
-                ".ixquick.com"
+                ".ixquick.com",
+                ".startpage.com"
             ]
         }
     ]

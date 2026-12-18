@@ -8,8 +8,8 @@
                 "hihonorcloud.com",
                 "honor.cn",
                 "honor.com",
-                "honorfile.com",
-                "honor.com.cn"
+                "honor.com.cn",
+                "honorfile.com"
             ],
             "domain_suffix": [
                 ".hihonor.cn",
@@ -18,8 +18,8 @@
                 ".hihonorcloud.com",
                 ".honor.cn",
                 ".honor.com",
-                ".honorfile.com",
-                ".honor.com.cn"
+                ".honor.com.cn",
+                ".honorfile.com"
             ]
         }
     ]

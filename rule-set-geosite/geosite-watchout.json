@@ -2,12 +2,12 @@
     "rules": [
         {
             "domain": [
-                "watchout.tw",
-                "waa.tw"
+                "waa.tw",
+                "watchout.tw"
             ],
             "domain_suffix": [
-                ".watchout.tw",
-                ".waa.tw"
+                ".waa.tw",
+                ".watchout.tw"
             ]
         }
     ]

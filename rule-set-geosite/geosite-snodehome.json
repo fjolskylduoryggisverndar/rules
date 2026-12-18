@@ -2,14 +2,14 @@
     "rules": [
         {
             "domain": [
-                "szbdyd.com",
+                "snodehome.cn",
                 "snodehome.com",
-                "snodehome.cn"
+                "szbdyd.com"
             ],
             "domain_suffix": [
-                ".szbdyd.com",
+                ".snodehome.cn",
                 ".snodehome.com",
-                ".snodehome.cn"
+                ".szbdyd.com"
             ]
         }
     ]

@@ -42,6 +42,7 @@
                 "myipinfo.cn",
                 "pingip.cn",
                 "seeip.cn",
+                "testipv6.cn",
                 "todetect.cn",
                 "whatip.cn",
                 "whatismyip.com.cn",
@@ -54,8 +55,7 @@
                 "ipv6test.wcode.net",
                 "mip.chinaz.com",
                 "v6test.ipgg.cn",
-                "whois.pconline.com.cn",
-                "testipv6.cn"
+                "whois.pconline.com.cn"
             ],
             "domain_suffix": [
                 ".chaip.me",
@@ -98,10 +98,10 @@
                 ".myipinfo.cn",
                 ".pingip.cn",
                 ".seeip.cn",
+                ".testipv6.cn",
                 ".todetect.cn",
                 ".whatip.cn",
-                ".whatismyip.com.cn",
-                ".testipv6.cn"
+                ".whatismyip.com.cn"
             ]
         }
     ]

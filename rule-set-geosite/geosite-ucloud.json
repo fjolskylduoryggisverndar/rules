@@ -22,6 +22,7 @@
                 "ucgslb.top",
                 "ucloud-edm.com",
                 "ucloud.cn",
+                "ucloud.com.cn",
                 "ucloud365.com",
                 "ucloudadmin.com",
                 "ucloudapi.com",
@@ -52,10 +53,9 @@
                 "unaming.cn",
                 "unaming.info",
                 "unaming.net",
+                "urtc.com.cn",
                 "uslk.net",
-                "uucl.vip",
-                "ucloud.com.cn",
-                "urtc.com.cn"
+                "uucl.vip"
             ],
             "domain_suffix": [
                 ".apimkt.net",
@@ -78,6 +78,7 @@
                 ".ucgslb.top",
                 ".ucloud-edm.com",
                 ".ucloud.cn",
+                ".ucloud.com.cn",
                 ".ucloud365.com",
                 ".ucloudadmin.com",
                 ".ucloudapi.com",
@@ -108,10 +109,9 @@
                 ".unaming.cn",
                 ".unaming.info",
                 ".unaming.net",
+                ".urtc.com.cn",
                 ".uslk.net",
-                ".uucl.vip",
-                ".ucloud.com.cn",
-                ".urtc.com.cn"
+                ".uucl.vip"
             ]
         }
     ]

@@ -4,18 +4,18 @@
             "domain": [
                 "sto-express.cn",
                 "sto-express.com",
+                "sto-express.com.cn",
                 "sto.cn",
                 "stointl.com",
-                "stosolution.com",
-                "sto-express.com.cn"
+                "stosolution.com"
             ],
             "domain_suffix": [
                 ".sto-express.cn",
                 ".sto-express.com",
+                ".sto-express.com.cn",
                 ".sto.cn",
                 ".stointl.com",
-                ".stosolution.com",
-                ".sto-express.com.cn"
+                ".stosolution.com"
             ]
         }
     ]

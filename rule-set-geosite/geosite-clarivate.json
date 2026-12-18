@@ -3,17 +3,17 @@
         {
             "domain": [
                 "clarivate.com",
-                "webofknowledge.com",
-                "webofscience.com",
+                "isiknowledge.com",
                 "newisiknowledge.com",
-                "isiknowledge.com"
+                "webofknowledge.com",
+                "webofscience.com"
             ],
             "domain_suffix": [
                 ".clarivate.com",
-                ".webofknowledge.com",
-                ".webofscience.com",
+                ".isiknowledge.com",
                 ".newisiknowledge.com",
-                ".isiknowledge.com"
+                ".webofknowledge.com",
+                ".webofscience.com"
             ]
         }
     ]

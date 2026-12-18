@@ -2,18 +2,18 @@
     "rules": [
         {
             "domain": [
+                "hoopchina.com.cn",
                 "hupu.com",
                 "hupucdn.com",
                 "shihuo.cn",
-                "shihuocdn.cn",
-                "hoopchina.com.cn"
+                "shihuocdn.cn"
             ],
             "domain_suffix": [
+                ".hoopchina.com.cn",
                 ".hupu.com",
                 ".hupucdn.com",
                 ".shihuo.cn",
-                ".shihuocdn.cn",
-                ".hoopchina.com.cn"
+                ".shihuocdn.cn"
             ]
         }
     ]

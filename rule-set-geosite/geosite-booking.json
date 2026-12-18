@@ -2,14 +2,14 @@
     "rules": [
         {
             "domain": [
+                "booking.cn",
                 "booking.com",
-                "bstatic.com",
-                "booking.cn"
+                "bstatic.com"
             ],
             "domain_suffix": [
+                ".booking.cn",
                 ".booking.com",
-                ".bstatic.com",
-                ".booking.cn"
+                ".bstatic.com"
             ]
         }
     ]

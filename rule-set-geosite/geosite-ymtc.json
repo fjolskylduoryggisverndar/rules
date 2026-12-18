@@ -2,13 +2,13 @@
     "rules": [
         {
             "domain": [
-                "ymtc.com",
                 "ymtc.cn",
+                "ymtc.com",
                 "ymtc.com.cn"
             ],
             "domain_suffix": [
-                ".ymtc.com",
                 ".ymtc.cn",
+                ".ymtc.com",
                 ".ymtc.com.cn"
             ]
         }

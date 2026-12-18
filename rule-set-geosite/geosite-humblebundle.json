@@ -2,8 +2,8 @@
     "rules": [
         {
             "domain": [
-                "hb.imgix.net",
-                "humblebundle.com"
+                "humblebundle.com",
+                "hb.imgix.net"
             ],
             "domain_suffix": ".humblebundle.com"
         }

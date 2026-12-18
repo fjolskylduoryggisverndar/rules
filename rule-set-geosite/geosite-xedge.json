@@ -2,16 +2,16 @@
     "rules": [
         {
             "domain": [
-                "xedge.cc",
+                "ganjiangvpn.com",
                 "glxcc.net",
-                "xn0.cc",
-                "ganjiangvpn.com"
+                "xedge.cc",
+                "xn0.cc"
             ],
             "domain_suffix": [
-                ".xedge.cc",
+                ".ganjiangvpn.com",
                 ".glxcc.net",
-                ".xn0.cc",
-                ".ganjiangvpn.com"
+                ".xedge.cc",
+                ".xn0.cc"
             ]
         }
     ]

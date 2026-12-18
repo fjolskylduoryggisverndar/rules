@@ -2,8 +2,8 @@
     "rules": [
         {
             "domain": [
-                "apkmirror.disqus.com",
-                "apkmirror.com"
+                "apkmirror.com",
+                "apkmirror.disqus.com"
             ],
             "domain_suffix": ".apkmirror.com"
         }

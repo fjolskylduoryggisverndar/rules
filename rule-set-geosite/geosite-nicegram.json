@@ -2,14 +2,14 @@
     "rules": [
         {
             "domain": [
+                "adsgram.ai",
                 "nicegram.app",
-                "nicegram.cloud",
-                "adsgram.ai"
+                "nicegram.cloud"
             ],
             "domain_suffix": [
+                ".adsgram.ai",
                 ".nicegram.app",
-                ".nicegram.cloud",
-                ".adsgram.ai"
+                ".nicegram.cloud"
             ]
         }
     ]

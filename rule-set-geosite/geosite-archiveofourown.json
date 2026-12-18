@@ -3,15 +3,15 @@
         {
             "domain": [
                 "ao3.org",
-                "archiveofourown.org",
                 "archiveofourown.com",
-                "archiveofourown.net"
+                "archiveofourown.net",
+                "archiveofourown.org"
             ],
             "domain_suffix": [
                 ".ao3.org",
-                ".archiveofourown.org",
                 ".archiveofourown.com",
-                ".archiveofourown.net"
+                ".archiveofourown.net",
+                ".archiveofourown.org"
             ]
         }
     ]

@@ -2,6 +2,11 @@
     "rules": [
         {
             "domain": [
+                "badjs.weixinbridge.com",
+                "cnb.cool",
+                "cnb.space",
+                "coding.me",
+                "coding.net",
                 "openmidas.com",
                 "qq.design",
                 "qqgamedesign.com",
@@ -12,14 +17,14 @@
                 "tjstats.com",
                 "wegamedeveloper.com",
                 "weixinbridge.com",
-                "weui.io",
-                "cnb.cool",
-                "cnb.space",
-                "coding.me",
-                "coding.net",
-                "badjs.weixinbridge.com"
+                "weui.io"
             ],
             "domain_suffix": [
+                ".badjs.weixinbridge.com",
+                ".cnb.cool",
+                ".cnb.space",
+                ".coding.me",
+                ".coding.net",
                 ".openmidas.com",
                 ".qq.design",
                 ".qqgamedesign.com",
@@ -30,12 +35,7 @@
                 ".tjstats.com",
                 ".wegamedeveloper.com",
                 ".weixinbridge.com",
-                ".weui.io",
-                ".cnb.cool",
-                ".cnb.space",
-                ".coding.me",
-                ".coding.net",
-                ".badjs.weixinbridge.com"
+                ".weui.io"
             ]
         }
     ]

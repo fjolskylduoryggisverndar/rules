@@ -2,6 +2,7 @@
     "rules": [
         {
             "domain": [
+                "analytics.tiktok.com",
                 "bytedapm.com",
                 "muscdn.com",
                 "musical.ly",
@@ -10,7 +11,10 @@
                 "tiktok-row.net",
                 "tiktok.com",
                 "tiktokcdn-eu.com",
+                "tiktokcdn-us.com.edgesuite.net",
                 "tiktokcdn-us.com",
+                "tiktokcdn.com.akamaized.net",
+                "tiktokcdn.com.edgesuite.net",
                 "tiktokcdn.com",
                 "tiktokd.net",
                 "tiktokd.org",
@@ -20,6 +24,8 @@
                 "tiktokrow-cdn.com",
                 "tiktokshop.com",
                 "tiktokstaticb.com",
+                "tiktokv.com.edgekey.net",
+                "tiktokv.com.edgesuite.net",
                 "tiktokv.com",
                 "tiktokv.eu",
                 "tiktokv.us",
@@ -30,20 +36,15 @@
                 "ttlivecdn.com",
                 "ttoverseaus.net",
                 "ttwstatic.com",
-                "tiktokcdn-us.com.edgesuite.net",
-                "tiktokcdn.com.akamaized.net",
-                "tiktokcdn.com.edgesuite.net",
-                "tiktokv.com.edgekey.net",
-                "tiktokv.com.edgesuite.net",
-                "p16-tiktokcdn-com.akamaized.net",
                 "p16-tiktok-dm-sticker-sign-sg.ibyteimg.com",
+                "p16-tiktokcdn-com.akamaized.net",
                 "roovza-launches.appsflyersdk.com",
                 "roovza.inapps.appsflyersdk.com",
                 "roovza.launches.appsflyersdk.com",
-                "roovza.skadsdk.appsflyersdk.com",
-                "analytics.tiktok.com"
+                "roovza.skadsdk.appsflyersdk.com"
             ],
             "domain_suffix": [
+                ".analytics.tiktok.com",
                 ".bytedapm.com",
                 ".muscdn.com",
                 ".musical.ly",
@@ -52,7 +53,10 @@
                 ".tiktok-row.net",
                 ".tiktok.com",
                 ".tiktokcdn-eu.com",
+                ".tiktokcdn-us.com.edgesuite.net",
                 ".tiktokcdn-us.com",
+                ".tiktokcdn.com.akamaized.net",
+                ".tiktokcdn.com.edgesuite.net",
                 ".tiktokcdn.com",
                 ".tiktokd.net",
                 ".tiktokd.org",
@@ -62,6 +66,8 @@
                 ".tiktokrow-cdn.com",
                 ".tiktokshop.com",
                 ".tiktokstaticb.com",
+                ".tiktokv.com.edgekey.net",
+                ".tiktokv.com.edgesuite.net",
                 ".tiktokv.com",
                 ".tiktokv.eu",
                 ".tiktokv.us",
@@ -71,13 +77,7 @@
                 ".ttcdn-us.com",
                 ".ttlivecdn.com",
                 ".ttoverseaus.net",
-                ".ttwstatic.com",
-                ".tiktokcdn-us.com.edgesuite.net",
-                ".tiktokcdn.com.akamaized.net",
-                ".tiktokcdn.com.edgesuite.net",
-                ".tiktokv.com.edgekey.net",
-                ".tiktokv.com.edgesuite.net",
-                ".analytics.tiktok.com"
+                ".ttwstatic.com"
             ]
         }
     ]

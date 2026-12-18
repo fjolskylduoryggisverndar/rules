@@ -2,12 +2,12 @@
     "rules": [
         {
             "domain": [
-                "servicepipe.tech",
-                "servicepipe.ru"
+                "servicepipe.ru",
+                "servicepipe.tech"
             ],
             "domain_suffix": [
-                ".servicepipe.tech",
-                ".servicepipe.ru"
+                ".servicepipe.ru",
+                ".servicepipe.tech"
             ]
         }
     ]

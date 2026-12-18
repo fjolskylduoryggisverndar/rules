@@ -2,6 +2,9 @@
     "rules": [
         {
             "domain": [
+                "litv.tv",
+                "litvfreepc.akamaized.net",
+                "ofiii.com",
                 "ntdfreemobile-tgc.cdn.hinet.net",
                 "ntdfreepc-tgc.cdn.hinet.net",
                 "ntdfreetv-tgc.cdn.hinet.net",
@@ -9,15 +12,12 @@
                 "ntdofifreemobile-tgc.cdn.hinet.net",
                 "ntdofifreepc-tgc.cdn.hinet.net",
                 "ntdofifreetv-tgc.cdn.hinet.net",
-                "ntdofifreevcpc-tgc.cdn.hinet.net",
-                "litv.tv",
-                "ofiii.com",
-                "litvfreepc.akamaized.net"
+                "ntdofifreevcpc-tgc.cdn.hinet.net"
             ],
             "domain_suffix": [
                 ".litv.tv",
-                ".ofiii.com",
-                ".litvfreepc.akamaized.net"
+                ".litvfreepc.akamaized.net",
+                ".ofiii.com"
             ]
         }
     ]

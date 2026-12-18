@@ -2,14 +2,14 @@
     "rules": [
         {
             "domain": [
-                "cloudflareinsights.com",
+                "akstat.io",
                 "cloudflareinsights-cn.com",
-                "akstat.io"
+                "cloudflareinsights.com"
             ],
             "domain_suffix": [
-                ".cloudflareinsights.com",
+                ".akstat.io",
                 ".cloudflareinsights-cn.com",
-                ".akstat.io"
+                ".cloudflareinsights.com"
             ]
         }
     ]

@@ -2,16 +2,16 @@
     "rules": [
         {
             "domain": [
+                "more.tv",
                 "restream-media.net",
                 "restream.ru",
-                "more.tv",
                 "wink.am",
                 "wink.ru"
             ],
             "domain_suffix": [
+                ".more.tv",
                 ".restream-media.net",
                 ".restream.ru",
-                ".more.tv",
                 ".wink.am",
                 ".wink.ru"
             ]

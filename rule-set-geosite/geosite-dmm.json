@@ -2,15 +2,14 @@
     "rules": [
         {
             "domain": [
-                "api-p.videomarket.jp",
-                "dmm.com",
+                "ad.games.dmm.com",
+                "bluekai.com",
                 "dmm-extension.com",
+                "dmm.co.jp",
+                "dmm.com",
                 "dmmapis.com",
                 "dmmrex.com",
                 "fanza.jp",
-                "dmm.co.jp",
-                "ad.games.dmm.com",
-                "bluekai.com",
                 "fout.jp",
                 "gmossp-sp.jp",
                 "i-mobile.co.jp",
@@ -19,17 +18,18 @@
                 "ladsp.com",
                 "microad.co.jp",
                 "microad.jp",
-                "socdm.com"
+                "socdm.com",
+                "api-p.videomarket.jp"
             ],
             "domain_suffix": [
-                ".dmm.com",
+                ".ad.games.dmm.com",
+                ".bluekai.com",
                 ".dmm-extension.com",
+                ".dmm.co.jp",
+                ".dmm.com",
                 ".dmmapis.com",
                 ".dmmrex.com",
                 ".fanza.jp",
-                ".dmm.co.jp",
-                ".ad.games.dmm.com",
-                ".bluekai.com",
                 ".fout.jp",
                 ".gmossp-sp.jp",
                 ".i-mobile.co.jp",

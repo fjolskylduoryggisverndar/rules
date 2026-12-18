@@ -2,24 +2,24 @@
     "rules": [
         {
             "domain": [
+                "cbjq.com",
                 "seasungames.cn",
                 "seasungames.com",
                 "seasunwbl.com",
+                "testplus.cn",
                 "xishanju.com",
                 "xoyo.com",
-                "xoyocdn.com",
-                "cbjq.com",
-                "testplus.cn"
+                "xoyocdn.com"
             ],
             "domain_suffix": [
+                ".cbjq.com",
                 ".seasungames.cn",
                 ".seasungames.com",
                 ".seasunwbl.com",
+                ".testplus.cn",
                 ".xishanju.com",
                 ".xoyo.com",
-                ".xoyocdn.com",
-                ".cbjq.com",
-                ".testplus.cn"
+                ".xoyocdn.com"
             ]
         }
     ]

@@ -2,15 +2,15 @@
     "rules": [
         {
             "domain": [
-                "dynacw.com",
                 "dynacw.co.jp",
+                "dynacw.com",
                 "dynacw.com.cn",
                 "dynacw.com.hk",
                 "dynacw.com.tw"
             ],
             "domain_suffix": [
-                ".dynacw.com",
                 ".dynacw.co.jp",
+                ".dynacw.com",
                 ".dynacw.com.cn",
                 ".dynacw.com.hk",
                 ".dynacw.com.tw"

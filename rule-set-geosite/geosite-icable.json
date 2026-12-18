@@ -2,20 +2,20 @@
     "rules": [
         {
             "domain": [
-                "i-cablecomm.com",
+                "cabletv.com.hk",
                 "fantv.hk",
                 "hkopentv.com",
                 "hoy.tv",
                 "i-cable.com",
-                "cabletv.com.hk"
+                "i-cablecomm.com"
             ],
             "domain_suffix": [
-                ".i-cablecomm.com",
+                ".cabletv.com.hk",
                 ".fantv.hk",
                 ".hkopentv.com",
                 ".hoy.tv",
                 ".i-cable.com",
-                ".cabletv.com.hk"
+                ".i-cablecomm.com"
             ]
         }
     ]

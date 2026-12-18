@@ -2,12 +2,12 @@
     "rules": [
         {
             "domain": [
-                "kingkongapp.com",
-                "kingkong.com.tw"
+                "kingkong.com.tw",
+                "kingkongapp.com"
             ],
             "domain_suffix": [
-                ".kingkongapp.com",
-                ".kingkong.com.tw"
+                ".kingkong.com.tw",
+                ".kingkongapp.com"
             ]
         }
     ]
