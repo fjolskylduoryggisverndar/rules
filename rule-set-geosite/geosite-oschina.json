@@ -6,6 +6,7 @@
                 "gitee.io",
                 "giteeusercontent.com",
                 "moark.com",
+                "oschina.cn",
                 "oschina.net"
             ],
             "domain_suffix": [
@@ -13,6 +14,7 @@
                 ".gitee.io",
                 ".giteeusercontent.com",
                 ".moark.com",
+                ".oschina.cn",
                 ".oschina.net"
             ]
         }

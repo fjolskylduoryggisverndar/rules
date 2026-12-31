@@ -2,12 +2,16 @@
     "rules": [
         {
             "domain": [
-                "analytics.tiktok.com",
+                "ads-api.tiktok.com",
+                "ads-sg.tiktok.com",
+                "ads.tiktok.com",
                 "dt.dbankcloud.ru",
                 "htrace.wetvinfo.com"
             ],
             "domain_suffix": [
-                ".analytics.tiktok.com",
+                ".ads-api.tiktok.com",
+                ".ads-sg.tiktok.com",
+                ".ads.tiktok.com",
                 ".dt.dbankcloud.ru",
                 ".htrace.wetvinfo.com"
             ]

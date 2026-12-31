@@ -2,6 +2,7 @@
     "rules": [
         {
             "domain": [
+                "azurecr.cn",
                 "cdn.jetbrains.com",
                 "jetbrains.com.cn",
                 "microsoftreactor.cn",
@@ -29,6 +30,7 @@
                 "vscode.download.prss.microsoft.com"
             ],
             "domain_suffix": [
+                ".azurecr.cn",
                 ".cdn.jetbrains.com",
                 ".jetbrains.com.cn",
                 ".microsoftreactor.cn",

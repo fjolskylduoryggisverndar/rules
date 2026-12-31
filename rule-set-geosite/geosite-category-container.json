@@ -2,6 +2,7 @@
     "rules": [
         {
             "domain": [
+                "azurecr.cn",
                 "azurecr.io",
                 "docker.io",
                 "ecr.aws",
@@ -13,6 +14,7 @@
                 "registry.k8s.io"
             ],
             "domain_suffix": [
+                ".azurecr.cn",
                 ".azurecr.io",
                 ".docker.io",
                 ".ecr.aws",

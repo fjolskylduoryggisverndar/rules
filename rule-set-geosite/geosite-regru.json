@@ -4,12 +4,14 @@
             "domain": [
                 "reg.cloud",
                 "reg.com",
-                "reg.ru"
+                "reg.ru",
+                "regprivate.ru"
             ],
             "domain_suffix": [
                 ".reg.cloud",
                 ".reg.com",
-                ".reg.ru"
+                ".reg.ru",
+                ".regprivate.ru"
             ]
         }
     ]
